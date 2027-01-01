@@ -72,14 +72,14 @@ repos:
         description: Ensure that files end with a newline.
 
   - repo: https://github.com/tox-dev/tox-ini-fmt
-    rev: 862ac086ad15d25561e66cc5b4af7db6acafa80a  # frozen: 1.10.0
+    rev: 1a86e7b750000c7e29a432ad28b4c169a610953e  # frozen: 1.11.1
     hooks:
       - id: tox-ini-fmt
         name: tox.ini formatter
         description: Format the tox.ini file.
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: 50e0f3aee9dc5747a5f173f79a7417403c18dda6  # frozen: v2.30.3
+    rev: 33b740b07329c1bfffaa2831e225b894eb61dccd  # frozen: v2.31.6
     hooks:
       - id: pyproject-fmt
         name: pyproject.toml formatter
@@ -87,7 +87,7 @@ repos:
         args:
           - --indent=4
         additional_dependencies:
-          - tox==4.67.1 # https://github.com/tox-dev/tox/releases/latest
+          - tox==4.71.1 # https://github.com/tox-dev/tox/releases/latest
 
   - repo: https://github.com/abravalheri/validate-pyproject
     rev: 17e12779811926f000bdfa1795f9e3735dd71ac3  # frozen: 0.26
@@ -97,7 +97,7 @@ repos:
         description: Validate the pyproject.toml file.
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0494aa7fa1314e98913a41227d8f0a515b2c1049  # frozen: 0.38.2
+    rev: 5cd68003238a7d47422b94d96a5fa492667cc92c  # frozen: 0.40.0
     hooks:
       - id: check-github-actions
         name: Check GitHub Actions
@@ -124,7 +124,7 @@ repos:
           - --verbose
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: f368fb366ff7f2f808dd324b83a6d32267799e19  # frozen: v0.17.2
+    rev: 580f4ecf88124e8226fb96231fe92f115d14b339  # frozen: v0.17.8
     hooks:
       - id: ruff-check
       - id: ruff-format
